@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Departments | HR System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2 class="logo">HR System</h2>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="employees.html">Employees</a>
+            <a class="active" href="departments.html">Departments</a>
+            <a href="leave-requests.html">Leave Request</a>
+            <a href="#">Settings</a>
+        </nav>
+    </aside>
+
+    <!-- MAIN -->
+    <main>
+        <header class="topbar">
+            <h1>Departments</h1>
+            <div class="user-badge">Admin</div>
+        </header>
+
+        <div class="container">
+
+            <button class="add-btn" onclick="openModal()">+ Add Department</button>
+
+            <table class="employee-table">
+                <thead>
+                    <tr>
+                        <th>Department Name</th>
+                        <th>Total Employees</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>IT</td>
+                        <td>12</td>
+                        <td class="actions">
+                            <button class="edit-btn">Edit</button>
+                            <button class="delete-btn">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>HR</td>
+                        <td>5</td>
+                        <td class="actions">
+                            <button class="edit-btn">Edit</button>

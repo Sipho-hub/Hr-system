@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leave Requests | HR System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2 class="logo">HR System</h2>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="employees.html">Employees</a>
+            <a href="departments.html">Departments</a>
+            <a class="active" href="leave-requests.html">Leave Request</a>
+            <a href="#">Settings</a>
+        </nav>
+    </aside>
+
+    <!-- MAIN -->
+    <main>
+        <header class="topbar">
+            <h1>Leave Requests</h1>
+            <div class="user-badge">Admin</div>
+        </header>
+
+        <div class="container">
+
+            <table class="employee-table">
+                <thead>
+                    <tr>
+                        <th>Employee</th>
+                        <th>Leave Type</th>
+                        <th>From</th>
+                        <th>To</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Jane Doe</td>
+                        <td>Annual</td>
+                        <td>2026-01-10</td>
+                        <td>2026-01-15</td>
+                        <td><span class="badge pending">Pending</span></td>
+                        <td class="actions">
+            <button class="edit-btn" onclick="approveLeave(this)">Approve</button>
+            <button class="delete-btn" onclick="rejectLeave(this)">Reject</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>John Smith</td>
+                        <td>Sick</td>
+                        <td>2026-01-05</td>
+                        <td>2026-01-06</td>
+                        <td><span class="badge approved">Approved</span></td>
+                        <td>-</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+    </main>
+</div>
+
+</body>
+</html>

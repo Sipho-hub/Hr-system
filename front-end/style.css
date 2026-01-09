@@ -1,0 +1,208 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ROOT COLORS */
+:root {
+    --primary: #1e3a8a;
+    --bg: #eef1f6;
+    --white: #ffffff;
+    --text: #2b2b2b;
+    --radius: 14px;
+}
+
+/* GENERAL */
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    margin: 0;
+}
+
+/* LAYOUT: SIDEBAR + MAIN */
+.layout {
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 230px;
+    background: var(--white);
+    height: 100vh;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    padding: 30px 20px;
+}
+
+.sidebar .logo {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: var(--primary);
+}
+
+.sidebar nav a {
+    display: block;
+    padding: 12px 10px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    font-weight: 500;
+    cursor: pointer;
+    color: #555;
+    transition: 0.2s;
+}
+
+.sidebar nav a:hover {
+    background: var(--primary);
+    color: white;
+}
+
+.sidebar nav .active {
+    background: var(--primary);
+    color: white;
+}
+
+/* MAIN AREA */
+main {
+    flex: 1;
+}
+
+/* TOPBAR */
+.topbar {
+    background: var(--white);
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.user-badge {
+    background: var(--primary);
+    color: white;
+    padding: 8px 14px;
+    border-radius: 20px;
+}
+
+/* PAGE CONTAINER */
+.container {
+    padding: 30px;
+}
+
+/* STAT CARDS */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: var(--white);
+    padding: 25px;
+    border-radius: var(--radius);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card h3 {
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.card .icon {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.icon.blue { color: #2563eb; }
+.icon.green { color: #16a34a; }
+.icon.orange { color: #f59e0b; }
+
+/* BUTTON */
+.add-btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 25px 0;
+    transition: 0.2s ease;
+}
+
+.add-btn:hover {
+    opacity: 0.9;
+    transform: scale(1.02);
+}
+
+.add-btn.full {
+    width: 100%;
+}
+
+/* TABLE */
+.employee-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 12px;
+}
+
+.employee-table th {
+    background: var(--primary);
+    color: white;
+    padding: 14px;
+    border-radius: 8px;
+}
+
+.employee-table td {
+    background: white;
+    padding: 14px;
+    border-radius: 10px;
+    box-shadow: 0 2px 7px rgba(0,0,0,0.08);
+}
+
+/* MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 25px;
+    width: 350px;
+    border-radius: var(--radius);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    animation: fadeIn 0.3s ease;
+}
+
+.modal input,
+.modal select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.close {
+    float: right;
+    cursor: pointer;
+    font-size: 22px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-7px); }
+    to { opacity: 1; transform: translateY(0); }
+}

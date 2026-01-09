@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Dashboard System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+        <h2 class="logo">HR System</h2>
+        <nav>
+            <a class="active">Dashboard</a>
+           <a href="employees.html">Employees</a>
+            <a href="departments.html">Departments</a>
+            <a href="leave request.html">Leave Request</a>
+            <a>Settings</a>
+            
+        </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- TOP HEADER BAR -->
+        <header class="topbar">
+            <h1>Dashboard</h1>
+            <div class="user-badge">Admin</div>
+        </header>
+
+        <div class="container">
+
+            <!-- STAT CARDS -->
+            <div class="stats">
+                <div class="card">
+                    <div class="icon blue">👥</div>
+                    <h3 id="totalEmployees">0</h3>
+                    <p>Total Employees</p>
+                </div>
+
+                <div class="card">
+                    <div class="icon green">🏢</div>
+                    <h3 id="departmentsCount">0</h3>
+                    <p>Departments</p>
+                </div>
+
+                <div class="card">
+                    <div class="icon orange">⚡</div>
+                    <h3 id="activeEmployees">0</h3>
+                    <p>Active Staff</p>
+                </div>
+            </div>
+
+            <!-- ADD BUTTON -->
+            <button class="add-btn" onclick="openModal()">+ Add Employee</button>
+
+            <!-- EMPLOYEE TABLE -->
+            <table class="employee-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Role</th>
+                        <th>Department</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="employeeList"></tbody>
+            </table>
+
+        </div>
+
+    </main>
+</div>
+
+<!-- ADD EMPLOYEE MODAL -->
+<div class="modal" id="addModal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <h3>Add Employee</h3>
+
+        <input type="text" id="empName" placeholder="Full Name">
+        <input type="text" id="empRole" placeholder="Role">
+        <input type="text" id="empDepartment" placeholder="Department">
+
+        <select id="empStatus">
+            <option value="Active">Active</option>
+            <option value="On Leave">On Leave</option>
+        </select>
+
+        <button class="add-btn full" onclick="addEmployee()">Save</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

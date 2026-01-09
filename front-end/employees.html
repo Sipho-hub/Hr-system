@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employees | HR System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- LEFT SIDEBAR -->
+   <aside class="sidebar">
+        <h2 class="logo">HR System</h2>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="employees.html">Employees</a>
+            <a href="departments.html">Departments</a>
+            <a class="active" href="leave-requests.html">Leave Request</a>
+            <a href="#">Settings</a>
+        </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- TOP HEADER BAR -->
+        <header class="topbar">
+            <h1>Employees</h1>
+            <div class="user-badge">Admin</div>
+        </header>
+
+        <div class="container">
+
+            <!-- PAGE ACTIONS -->
+            <div class="page-actions">
+                <input 
+                    type="text" 
+                    class="search-input" 
+                    placeholder="Search employee by name, role, or department"
+                >
+
+                <button class="add-btn" onclick="openModal()">+ Add Employee</button>
+            </div>
+
+            <!-- EMPLOYEES TABLE -->
+            <table class="employee-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Role</th>
+                        <th>Department</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="employeeList">
+                    <!-- Dynamic rows -->
+                    <!-- Example row -->
+                    <!--
+                    <tr>
+                        <td>Jane Doe</td>
+                        <td>Frontend Developer</td>
+                        <td>IT</td>
+                        <td>Active</td>
+                        <td class="actions">
+                            <button class="edit-btn">Edit</button>
+                            <button class="delete-btn">Delete</button>
+                        </td>
+                    </tr>
+                    -->
+                </tbody>
+            </table>
+
+        </div>
+
+    </main>
+</div>
+
+<!-- ADD / EDIT EMPLOYEE MODAL -->
+<div class="modal" id="addModal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <h3>Add Employee</h3>
+
+        <input type="text" id="empName" placeholder="Full Name">
+        <input type="text" id="empRole" placeholder="Role">
+        <input type="text" id="empDepartment" placeholder="Department">
+
+        <select id="empStatus">
+            <option value="Active">Active</option>
+            <option value="On Leave">On Leave</option>
+        </select>
+
+        <button class="add-btn full" onclick="addEmployee()">Save</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
